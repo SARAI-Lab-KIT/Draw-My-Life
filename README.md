@@ -18,6 +18,20 @@ The image below showcases the setup of the experiment. You can click on the imag
 
 **Note**: For everything related to the robot, please check the [PixelBot](https://github.com/RomainMaure/PixelBot/tree/pixelbot_v2) repository.
 
+## Publications
+
+If you use this work in an academic context, please cite the [following publication](https://ieeexplore.ieee.org/abstract/document/11714957):
+
+* Maure, Romain, et al. "Draw My Life: Using Vision Language Models in Robot-Mediated Visual Storytelling to Support Self-Disclosure and Detect Intimate Conversations." 2026 IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN). IEEE, 2026.
+
+        @inproceedings{maure2026draw,
+          title={Draw My Life: Using Vision Language Models in Robot-Mediated Visual Storytelling to Support Self-Disclosure and Detect Intimate Conversations},
+          author={Maure, Romain and Liu, Junxian and Pfaefflin, Vincent and Neef, Caterina and Bruno, Barbara},
+          booktitle={2026 IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN)},
+          pages={2347--2354},
+          year={2026},
+          organization={IEEE}}
+
 ## License
 
 The whole repository is under [GPL-3.0](https://github.com/SARAI-Lab-KIT/draw_my_life_study_1/blob/main/LICENSE) license.
